@@ -1,0 +1,158 @@
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+    margin: 0;
+    color: #000;
+}
+.ventana{
+    background:linear-gradient(-60deg,rgba(2, 0, 36, 1) 30%,rgba(9, 9, 121, 1) 90%, rgb(89, 132, 193) 100%);
+    /* background: linear-gradient( ); */
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor{
+    background:linear-gradient(-60deg,rgb(3, 1, 37) 2%,rgba(9, 9, 121, 1) 80%, rgb(89, 132, 193,0.33) 100%);
+    width: 70%;
+    color: #000;
+    /* height: 500px; */
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    box-shadow: 15px 15px 30px 5px rgba(255, 255, 255, 0.3);
+    min-height: 500px;
+    
+}
+.ladoIzquierdo{
+    /* background: radial-gradient(circle, rgba(79,142,247,0.12) 0%, transparent 70%); */
+    border: 1px solid rgba(255,255,255,0.07);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 15px;
+    max-height: 500px;
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+    text-align: center;
+}
+@media (min-width:720px) {
+    .contenedor{
+        flex-direction: row;
+        width: 50%;
+    }
+
+    .ladoIzquierdo{
+        width: 40%;
+        border-radius: 15px 0px 0px 15px;
+    }
+
+    .ladoDerecho{
+        width: 60%;
+    }
+}
+.ladoIzquierdo >h2, p{
+    color: #fff;
+}
+.ladoDerecho{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    /* justify-content: space-around; */
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 15px;
+    flex: 1 1 60%;
+}
+input{
+    width: 80%;
+    padding: 8px;
+    font-size: 18px;
+    border-radius: 7px;
+    border: none;
+    background: linear-gradient(to bottom, transparent,rgba(255, 255, 255, 0.048) );
+    backdrop-filter: blur(10px);
+    color: white;
+    /* border-bottom: 1px solid rgb(70, 70, 70); */
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input:focus{
+    outline: none;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255,5);
+    font-size: 20px;
+    transition: border-bottom 0.2s ease;
+    transition: font-size 0.2s ease-in-out;
+}
+input::placeholder{
+    color: rgb(231, 231, 231);
+}
+
+.ladoDerecho>h2{
+    margin: 20px 0px 0px 0px;
+    font-size: 35px;
+    color: white;
+}
+.salarioP{
+    color: rgb(154, 231, 0);
+    font-weight: bold;
+    margin: 5px 0;
+}
+.bonificacionP{
+    color: darkblue;
+}
+.descuentoP{
+    color: rgb(255, 8, 8);
+}
+.final{
+    color: #563e09;
+}
+.mensaje{
+    color: white;
+    font-weight: bold;
+    margin: 0;
+}
+.contResultados{
+    text-align: center;
+    width: 100%;
+    height: auto;
+    margin: 15px 0;
+}
+.titulo{
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    margin: 4px 0;
+}
+.botones{
+    display: flex;
+    height: 100px;
+    /* background-color: aliceblue; */
+    width: 80%;
+    gap: 6px;
+    height: 50px;
+}
+button{
+    width: 100%;
+    padding: 4px;
+    font-size: 12px;
+    border-radius: 8px;
+    background-color: white;
+    color: black;
+    height: 80%;
+}
+button:hover{
+    width: 110%;
+    background-color: #4e84a2;
+    transition: width 0.2s ease;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
